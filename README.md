@@ -1,11 +1,11 @@
 # Hi, I'm Taz
 
-Independent developer in France. I build desktop and Android software, Unreal Engine tools and games, and I work a lot with local AI.
+Independent developer and agentic engineer in France. I build desktop and Android software, Unreal Engine tools and games, and I work a lot with local AI.
 
-## What I'm working towards
+## How I work
 
-- Becoming an AI engineer: local models, agentic engineering (agents, MCP, APIs, skills and how to control them).
-- Shipping products people can really use, and selling some of them.
+- No set goal: I build projects as the ideas come to me.
+- Agentic engineering: agents, MCP, APIs, skills and how to control them, including with local models.
 - Local first: software that works offline and keeps data on your machine.
 
 ## Projects
