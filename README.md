@@ -15,6 +15,7 @@ Independent developer and agentic engineer in France. I build desktop and Androi
 | [Secure Note](https://github.com/extrapirattaz/secure-note) | Encrypted notes that stay on your device, for Windows and Android (Rust, Tauri 2, Svelte) | Windows available, Android coming soon |
 | [Auto Elden Ring](https://github.com/extrapirattaz/auto-elden-ring) | Offline planner for Elden Ring: rune costs, farming estimates, save import (Python) | Released, 7.0.0 |
 | [Labtec Webcam Notebook driver](https://github.com/extrapirattaz/labtec-webcam-notebook-windows) | Brings an old webcam back to life on Windows 11, with no kernel driver (C++) | Released, 1.1.0 |
+| [kb2pad](https://github.com/extrapirattaz/kb2pad) | Turns a keyboard (analog Hall-effect or regular) and a mouse into a virtual Xbox 360 / DualShock 4 controller on Windows (Python) | Released, 0.4.0 (prototype) |
 | Ultimate Environment Framework | Environment plugin for Unreal Engine 5.8 | In development, private |
 | EON | Survival game with a strong focus on atmosphere | In development, private |
 
