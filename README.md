@@ -16,6 +16,7 @@ Independent developer and agentic engineer in France. I build desktop and Androi
 | [Auto Elden Ring](https://github.com/extrapirattaz/auto-elden-ring) | Offline planner for Elden Ring: rune costs, farming estimates, save import (Python) | Released, 7.0.0 |
 | [Labtec Webcam Notebook driver](https://github.com/extrapirattaz/labtec-webcam-notebook-windows) | Brings an old webcam back to life on Windows 11, with no kernel driver (C++) | Released, 1.1.0 |
 | [kb2pad](https://github.com/extrapirattaz/kb2pad) | Turns a keyboard (analog Hall-effect or regular) and a mouse into a virtual Xbox 360 / DualShock 4 controller on Windows (Python) | Released, 0.4.0 (prototype) |
+| [Kokpit Hub](https://github.com/extrapirattaz/kokpit-hub) | Self-hosted control room for AI coding agents with per-person access to local models and phone and desktop apps, a modified fork of [Harness Maxxing](https://github.com/makushingu/harness-maxxing) (Python, React) | Early development |
 | Ultimate Environment Framework | Environment plugin for Unreal Engine 5.8 | In development, private |
 | EON | Survival game with a strong focus on atmosphere | In development, private |
 
