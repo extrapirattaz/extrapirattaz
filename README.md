@@ -2,6 +2,8 @@
 
 Independent developer and agentic engineer in France. I build desktop and Android software, Unreal Engine tools and games, and I work a lot with local AI.
 
+**Website:** https://tazdev.extrapirattaz.workers.dev
+
 ## How I work
 
 - No set goal: I build projects as the ideas come to me.
@@ -10,20 +12,21 @@ Independent developer and agentic engineer in France. I build desktop and Androi
 
 ## Projects
 
-| Project | What it is | State |
+| Project | What it is | Status |
 |---|---|---|
-| [Secure Note](https://github.com/extrapirattaz/secure-note) | Encrypted notes that stay on your device, for Windows and Android (Rust, Tauri 2, Svelte) | Windows available, Android coming soon |
-| [Auto Elden Ring](https://github.com/extrapirattaz/auto-elden-ring) | Offline planner for Elden Ring: rune costs, farming estimates, save import (Python) | Released, 7.0.0 |
-| [Labtec Webcam Notebook driver](https://github.com/extrapirattaz/labtec-webcam-notebook-windows) | Brings an old webcam back to life on Windows 11, with no kernel driver (C++) | Released, 1.1.0 |
-| [kb2pad](https://github.com/extrapirattaz/kb2pad) | Turns a keyboard (analog Hall-effect or regular) and a mouse into a virtual Xbox 360 / DualShock 4 controller on Windows (Python) | Released, 0.4.0 (prototype) |
-| [Kokpit Hub](https://github.com/extrapirattaz/kokpit-hub) | One self-hosted app for AI work with local models first: chat, projects, people, GitHub pull requests, phone and desktop apps, a modified fork of [Harness Maxxing](https://github.com/makushingu/harness-maxxing) (Python, React) | [Released, 0.11.0](https://github.com/extrapirattaz/kokpit-hub/releases/latest) (early) |
-| Ultimate Environment Framework | Environment plugin for Unreal Engine 5.8 | In development, private |
-| EON | Survival game with a strong focus on atmosphere | In development, private |
+| [Kokpit Hub](https://github.com/extrapirattaz/kokpit-hub) | One self-hosted app for AI work with local models first: chat, projects, people, GitHub pull requests, phone and desktop apps. A modified fork of [Harness Maxxing](https://github.com/makushingu/harness-maxxing) (Python, React) | 🟢 In progress · [latest release](https://github.com/extrapirattaz/kokpit-hub/releases/latest) |
+| KNO | Local-first knowledge notes that give every AI agent the same structured memory (Rust) | 🟢 In progress · going public soon |
+| EON | Survival game on Unreal Engine 5.8 (C++) | 🟢 In progress · private |
+| Ultimate Environment Framework | Environment plugin for Unreal Engine 5.8 (C++) | 🟠 In development, paused · private |
+| [Secure Note](https://github.com/extrapirattaz/secure-note) | Encrypted notes that stay on your device, for Windows and Android (Rust, Tauri 2, Svelte) | 🔵 Done, new version to come · [latest release](https://github.com/extrapirattaz/secure-note/releases/latest) |
+| [kb2pad](https://github.com/extrapirattaz/kb2pad) | Keyboard and mouse as a virtual Xbox 360 / DualShock 4 controller on Windows (Python) | 🟠 Paused (prototype) · [latest release](https://github.com/extrapirattaz/kb2pad/releases/latest) |
+| [Auto Elden Ring](https://github.com/extrapirattaz/auto-elden-ring) | Offline planner for Elden Ring (Python) | 🟠 Paused until new ideas · [latest release](https://github.com/extrapirattaz/auto-elden-ring/releases/latest) |
+| [Labtec Webcam Notebook driver](https://github.com/extrapirattaz/labtec-webcam-notebook-windows) | Brings an old webcam back to life on Windows 11, with no kernel driver (C++) | ✅ Finished · [latest release](https://github.com/extrapirattaz/labtec-webcam-notebook-windows/releases/latest) |
 
 ## Languages and tools
 
 - **Favourite languages:** Rust, Python
-- **Also use:** C++, TypeScript, Luau
+- **Also use:** C++, TypeScript
 - **Tools:** Tauri 2, Svelte, Unreal Engine 5.8, Ollama, Docker, MCP, Git
 
 ## My setup
