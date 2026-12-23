@@ -17,7 +17,7 @@ Independent developer and agentic engineer in France. I build desktop and Androi
 | [Kokpit Hub](https://github.com/extrapirattaz/kokpit-hub) | One self-hosted app for AI work with local models first: 100 % local: chat, projects, agents made in one click that write their own skills and schedules, MCP connectors, plugins and skills in a few clicks (one Google account for Gmail, Drive, Calendar...), import from Claude Code, a quick talk with any local image, video, voice or text model, a Project mode, local accounts with per-person limits, advisers, machines with live figures, GitHub pull requests, Windows (0.18.0) and Android (0.17.0) apps. A modified fork of [Harness Maxxing](https://github.com/makushingu/harness-maxxing) (Python, React) | 🟢 In progress · [latest release](https://github.com/extrapirattaz/kokpit-hub/releases/latest) |
 | KNO | Local-first knowledge notes that give every AI agent the same structured memory (Rust) | 🟢 In progress · going public soon |
 | EON | Survival game on Unreal Engine 5.8 (C++) | 🟢 In progress · private |
-| Ultimate Environment Framework | Environment plugin for Unreal Engine 5.8 (C++) | 🟢 In progress · private |
+| Ultimate Environment Framework | Plugin that builds whole environments in Unreal Engine 5.9 and 5.8, with an MCP server to drive it from an AI client (C++) | 🟢 In progress · private |
 | [Secure Note](https://github.com/extrapirattaz/secure-note) | Encrypted notes that stay on your device, for Windows and Android (Rust, Tauri 2, Svelte) | 🔵 Done, new version to come · [latest release](https://github.com/extrapirattaz/secure-note/releases/latest) |
 | [kb2pad](https://github.com/extrapirattaz/kb2pad) | Keyboard and mouse as a virtual Xbox 360 / DualShock 4 controller on Windows (Python) | 🟠 Paused · [latest release](https://github.com/extrapirattaz/kb2pad/releases/latest) |
 | [Auto Elden Ring](https://github.com/extrapirattaz/auto-elden-ring) | Offline planner for Elden Ring (Python) | 🟠 Paused until new ideas · [latest release](https://github.com/extrapirattaz/auto-elden-ring/releases/latest) |
@@ -27,7 +27,7 @@ Independent developer and agentic engineer in France. I build desktop and Androi
 
 - **Favourite languages:** Rust, Python
 - **Also use:** C++, TypeScript
-- **Tools:** Tauri 2, Svelte, Unreal Engine 5.8, Ollama, Docker, MCP, Git
+- **Tools:** Tauri 2, Svelte, Unreal Engine 5.9, Ollama, Docker, MCP, Git
 
 ## My setup
 
