@@ -18,7 +18,7 @@ Independent developer and agentic engineer in France. I build desktop and Androi
 | EON | Survival game on Unreal Engine 5.8 (C++) | 🟢 In progress · private |
 | Ultimate Environment Framework | Plugin that builds whole environments in Unreal Engine 5.9 and 5.8, with an MCP server to drive it from an AI client (C++). Version 2.5.0 | 🟢 In progress · private |
 | [KNO](https://github.com/extrapirattaz/kno) | One local Markdown memory shared by Claude Code, Codex, Cursor and other AI agents, for Windows and Linux (Rust, Tauri 2, Svelte) | ✅ Finished (1.0) · [latest release](https://github.com/extrapirattaz/kno/releases/latest) |
-| [Secure Note](https://github.com/extrapirattaz/secure-note) | Encrypted notes that stay on your device, for Windows and Android (Rust, Tauri 2, Svelte) | 🔵 Done, new version to come · [latest release](https://github.com/extrapirattaz/secure-note/releases/latest) |
+| [Secure Note](https://github.com/extrapirattaz/secure-note) | Encrypted notes that stay on your device, free for Windows and Android, APKs in the releases (Rust, Tauri 2, Svelte) | 🔵 Done, new version to come · [latest release](https://github.com/extrapirattaz/secure-note/releases/latest) |
 | [kb2pad](https://github.com/extrapirattaz/kb2pad) | Keyboard and mouse as a virtual Xbox 360 / DualShock 4 controller on Windows (Python) | 🟠 Paused · [latest release](https://github.com/extrapirattaz/kb2pad/releases/latest) |
 | [Labtec Webcam Notebook driver](https://github.com/extrapirattaz/labtec-webcam-notebook-windows) | Brings an old webcam back to life on Windows 11, with no kernel driver (C++) | ✅ Finished · [latest release](https://github.com/extrapirattaz/labtec-webcam-notebook-windows/releases/latest) |
 
